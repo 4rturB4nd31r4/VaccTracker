@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Pharmacy-counter vaccination decision support for Swiss pharmacists · <strong>Team Amazon.ia</strong> · <strong>GSK × START Hack League Zurich 2026</strong>
+  Pharmacy-counter vaccination decision support for Swiss pharmacists · <strong>Team Amazon.ia</strong> · <strong>GSK × START Hack League Zürich 2026</strong> (START Global & ETH Entrepreneur's Club)
 </p>
 
 <p align="center">
@@ -22,6 +22,9 @@ A pharmacist uploads or photographs a paper vaccination booklet, reviews extract
 
 | Specification | Value |
 | --- | --- |
+| **Event & organizers** | **START Hack League Zürich 2026** (December 2026), organized by **START Global & ETH Entrepreneur's Club** |
+| **Competition scope** | 100+ selected builders from top European universities (ETH Zurich, TUM, Imperial College) across 3 corporate cases (**GSK**, Cargo Sous Terrain, u-blox) competing for a **2,000 CHF** cash prize |
+| **Team & sprint** | **Team Amazon.ia** (3 engineers) · 36-hour sprint · **GSK** Swiss pharmacy product case |
 | **Reference date ("today")** | `2026-12-05` (evaluating the **1 January 2027** Swiss pharmacy vaccination reform) |
 | **Official data freeze** | `2026-12-02` (`GSK_Data_Pack/`) |
 | **Evaluated vaccines (8)** | `influenza`, `covid19`, `fsme`, `herpes_zoster`, `dt_dtpa`, `pneumococcal`, `meningococcal`, `rsv` |
@@ -32,6 +35,7 @@ A pharmacist uploads or photographs a paper vaccination booklet, reviews extract
 
 ## Contents
 
+- [Hackathon Context](#hackathon-context)
 - [Demo Walkthrough](#demo-walkthrough)
 - [User Journey](#user-journey)
 - [Technical Workflow & Architecture](#technical-workflow--architecture)
@@ -44,6 +48,14 @@ A pharmacist uploads or photographs a paper vaccination booklet, reviews extract
 - [Codebase Architecture Map](#codebase-architecture-map)
 - [CASE Coverage](#case-coverage)
 - [Maintaining the Frozen Sources](#maintaining-the-frozen-sources)
+
+---
+
+## Hackathon Context
+
+VaccTracker was built from scratch in **36 hours** by **Team Amazon.ia** during **START Hack League Zürich 2026** (December 2026), co-hosted by **START Global** and the **ETH Entrepreneur's Club**. The event brought together **100+ selected builders** from leading European universities—including ETH Zurich, TUM, and Imperial College—to solve **3 corporate cases** (**GSK**, Cargo Sous Terrain, and u-blox) for a **2,000 CHF** cash prize.
+
+Tackling **GSK's Swiss pharmacy vaccination product case**, our goal was to equip Swiss pharmacy counters for the **1 January 2027 OKP reform** (KLV Art. 12a) without storing any patient data or delegating clinical or legal decisions to generative models.
 
 ---
 
